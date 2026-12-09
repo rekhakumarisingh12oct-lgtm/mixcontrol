@@ -14,7 +14,7 @@ Control the volume of every Android app separately.
 
 ## Install
 
-1. Download the latest APK from the Releases page.
+1. [Download MixControl](https://github.com/rekhakumarisingh12oct-lgtm/mixcontrol/releases/latest/download/MixControl.apk) or open the Releases page.
 2. Allow installing from this source when Android asks.
 3. Install Shizuku and start it with Wireless debugging. The Help screen inside MixControl explains each step.
 4. Open MixControl, allow the permission, tick your apps and move the sliders.
